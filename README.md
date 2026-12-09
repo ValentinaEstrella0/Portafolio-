@@ -39,3 +39,14 @@ Servicios REST para la gestión de clientes, vuelos y reservas.
 - Aplicación de técnicas de normalización y clustering.
 
 **Tecnologías:** Python · Pandas · Scikit-learn
+
+---
+
+## Otros proyectos
+
+### Landing de la Expo TecNOA 2026
+
+Sitio web de la Expo TecNOA 2026, "Innovación desde nuestra tierra", la muestra de trabajos de campo de Sistemas de Información realizada en la UNJu el 2 de diciembre de 2026.
+
+- Sitio publicado: https://expotecnoa2026.netlify.app/
+- Código: https://github.com/ValentinaEstrella0/expotecnoa2026
