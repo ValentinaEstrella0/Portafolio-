@@ -25,12 +25,17 @@ Sistema web de mantenimiento preventivo y control de repuestos de una flota agr�
 
 ### Sistema de gestión de reservas
 
-Servicios REST para la gestión de clientes, vuelos y reservas.
+Sistema de agencia de viajes con arquitectura de microservicios: servicios REST para la gestión de clientes, vuelos y reservas.
 
-- Persistencia de datos con PostgreSQL.
-- Arquitectura basada en microservicios y comunicación entre servicios.
+- Tres microservicios (clientes, vuelos y reservas), cada uno con su propia base de datos PostgreSQL.
+- Servidor de configuración centralizado, con propiedades por servicio y por perfil (desarrollo y producción).
+- Descubrimiento de servicios con Eureka y punto de entrada único con API Gateway, que enruta hacia cada servicio.
+- Todo el entorno (servicios, bases de datos y datos iniciales) se levanta con Docker Compose, con chequeos de salud entre servicios.
+- Interfaz web en un repositorio aparte.
 
-**Tecnologías:** Java · Spring Boot · PostgreSQL · Docker
+**Tecnologías:** Java · Spring Boot · Spring Cloud · PostgreSQL · Docker
+
+**Código:** https://gitlab.com/agencia-de-viajes
 
 ### Análisis y procesamiento de datos
 
